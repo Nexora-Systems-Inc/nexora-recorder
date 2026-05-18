@@ -4,9 +4,7 @@ import React, { useState, useMemo } from "react";
 // BACKEND-READY WEBHOOK CONSTANTS
 // TODO: Paste n8n webhook URLs here when ready for live integration
 // ─────────────────────────────────────────────────────────────────────────────
-const SEARCH_WORKFLOW_URL = ""; // TODO: n8n search conversations endpoint
-const GET_CONVERSATION_URL = ""; // TODO: n8n get single conversation endpoint
-const SEND_PDF_WORKFLOW_URL = ""; // TODO: n8n send PDF endpoint
+
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Constants
